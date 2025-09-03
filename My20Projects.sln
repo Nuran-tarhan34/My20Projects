@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Project1_AdonetCustomer", "Project1_AdonetCustomer\Project1_AdonetCustomer.csproj", "{874329F5-F490-4915-9D69-AE6EC4B69D40}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Project2_EntityFrameworkDbFirstProduct", "Project2_EntityFrameworkDbFirstProduct\Project2_EntityFrameworkDbFirstProduct.csproj", "{5FE16204-5561-472D-A5FE-FD16B0D7BDEE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Project3_EntityFrameworkStatistics", "Project3_EntityFrameworkStatistics\Project3_EntityFrameworkStatistics.csproj", "{4733CAF3-247B-4920-90AC-C098655D414A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{874329F5-F490-4915-9D69-AE6EC4B69D40}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{874329F5-F490-4915-9D69-AE6EC4B69D40}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{874329F5-F490-4915-9D69-AE6EC4B69D40}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{874329F5-F490-4915-9D69-AE6EC4B69D40}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5FE16204-5561-472D-A5FE-FD16B0D7BDEE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5FE16204-5561-472D-A5FE-FD16B0D7BDEE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5FE16204-5561-472D-A5FE-FD16B0D7BDEE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5FE16204-5561-472D-A5FE-FD16B0D7BDEE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4733CAF3-247B-4920-90AC-C098655D414A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4733CAF3-247B-4920-90AC-C098655D414A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4733CAF3-247B-4920-90AC-C098655D414A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4733CAF3-247B-4920-90AC-C098655D414A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5F652145-ABF0-44D9-AC2F-9988554F3341}
+	EndGlobalSection
+EndGlobal
