@@ -16,7 +16,8 @@ namespace Project1_AdonetCustomer
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new FrmMap());
+            Application.Run(new FrmMap()); 
+
         }
     }
 }
